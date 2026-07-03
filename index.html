@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Ashu Bbu ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow: hidden;
+            background-color: #ffe5ec;
+            transition: background-color 1.5s ease;
+        }
+
+        /* Slide Viewport */
+        .slide-container {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+        }
+
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 1.5s cubic-bezier(0.4, 0, 0.2, 1);
+            z-index: 2;
+        }
+
+        .slide.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        /* All-Pink Cute Themes */
+        #slide1 {
+            background: linear-gradient(135deg, #ffe5ec, #ffc2d1);
+        }
+
+        #slide2 {
+            background: linear-gradient(135deg, #ffc2d1, #ffb3c1);
+        }
+
+        #slide3 {
+            background: linear-gradient(135deg, #ffb3c1, #ff85a2);
+        }
+
+        #slide4 {
+            background: linear-gradient(135deg, #ff85a2, #ff477e);
+        }
+
+        /* Typography & Motion Styling */
+        .title-welcome {
+            color: #ff477e;
+            font-size: 3.5rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+            animation: softFloat 4s ease-in-out infinite;
+            text-shadow: 0 4px 10px rgba(255, 71, 126, 0.2);
+        }
+
+        .subtitle-welcome {
+            color: #6c757d;
+            font-size: 1.2rem;
+            margin-bottom: 35px;
+            letter-spacing: 0.5px;
+        }
+
+        .title-birthday {
+            color: #ffffff;
+            font-size: 4rem;
+            font-weight: 700;
+            letter-spacing: 4px;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            animation: dreamGlow 2.5s ease-in-out infinite alternate;
+        }
+
+        /* Beautiful Glowing Photo Frame */
+        .photo-frame {
+            width: 220px;
+            height: 220px;
+            border-radius: 50%;
+            border: 6px solid #ffffff;
+            overflow: hidden;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 30px rgba(255, 71, 126, 0.6), 0 0 0 10px rgba(255, 255, 255, 0.2);
+            animation: softFloat 5s ease-in-out infinite;
+        }
+
+        .photo-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Grand Finale Message Styling */
+        .message-grand {
+            font-size: 2.6rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            line-height: 1.8;
+            max-width: 850px;
+            padding: 20px;
+            color: #ffffff;
+            text-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+            animation: softFloat 4s ease-in-out infinite;
+        }
+
+        .sub-message {
+            font-size: 1.9rem;
+            color: #ffe5ec;
+            margin-top: 20px;
+            font-weight: 500;
+            animation: pulseGlow 2s infinite alternate;
+        }
+
+        /* Buttons styling */
+        .action-btn {
+            background-color: #ffffff;
+            color: #ff477e;
+            border: none;
+            padding: 16px 45px;
+            font-size: 1.2rem;
+            font-weight: 700;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 6px 20px rgba(255, 71, 126, 0.3);
+            transition: all 0.3s ease;
+            z-index: 10;
+            opacity: 1;
+        }
+
+        .action-btn.hidden-btn {
+            opacity: 0;
+            pointer-events: none;
+            transform: scale(0.9);
+        }
+
+        .action-btn:hover {
+            transform: scale(1.06) translateY(-2px);
+            background-color: #ffe5ec;
+            box-shadow: 0 10px 25px rgba(255, 71, 126, 0.5);
+        }
+
+        .countdown-text {
+            font-size: 1.1rem;
+            color: #ffffff;
+            margin-top: 15px;
+            font-style: italic;
+            opacity: 0.8;
+        }
+
+        /* GIANT ULTRA-SLOW Animated Particles */
+        .particle {
+            position: absolute;
+            top: -90px;
+            pointer-events: none;
+            z-index: 1;
+            user-select: none;
+            animation: fallSwayRotation 18s linear infinite;
+        }
+
+        /* Keyframe Animations */
+        @keyframes softFloat {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        @keyframes dreamGlow {
+            0% { text-shadow: 0 0 10px rgba(255,255,255,0.4); transform: scale(1); }
+            100% { text-shadow: 0 0 30px rgba(255, 255, 255, 0.9), 0 0 10px rgba(255, 71, 126, 0.4); transform: scale(1.02); }
+        }
+
+        @keyframes pulseGlow {
+            0% { opacity: 0.8; }
+            100% { opacity: 1; text-shadow: 0 0 15px rgba(255,255,255,0.6); }
+        }
+
+        @keyframes fallSwayRotation {
+            0% {
+                transform: translateY(0) translateX(0) rotate(0deg);
+                opacity: 0;
+            }
+            8% {
+                opacity: 0.9;
+            }
+            92% {
+                opacity: 0.9;
+            }
+            100% {
+                transform: translateY(105vh) translateX(180px) rotate(450deg);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Beautiful Punjabi Romantic Track -->
+    <audio id="bg-music" loop preload="auto">
+        <source src="udaarian.mp3" type="audio/mp3">
+    </audio>
+
+    <div class="slide-container">
+        
+        <!-- SLIDE 1: WELCOME LANDING -->
+        <div class="slide active" id="slide1">
+            <h1 class="title-welcome">🌸 For Ashu Bbu 🎀</h1>
+            <p class="subtitle-welcome">I made something special for your birthday. Turn up your volume! 🧸</p>
+            <button class="action-btn" onclick="startPresentation()">Open Your Gift 🎁</button>
+        </div>
+
+        <!-- SLIDE 2: THE CELEBRATION MOMENT (WITH PICTURE) -->
+        <div class="slide" id="slide2">
+            <div class="photo-frame">
+                <img src="ashu.jpg" alt="Ashu Bbu">
+            </div>
+            <h1 class="title-birthday">Happy Birthday 🎉🎂</h1>
+            <button class="action-btn hidden-btn" id="btn-slide2" onclick="goToSlide3()">Click for More ❤️</button>
+            <p class="countdown-text" id="count-slide2">Looking gorgeous today... wait a moment 🐱✨</p>
+        </div>
+
+        <!-- SLIDE 3: PRE-MESSAGE DECORATION SLIDE (WITH PICTURE) -->
+        <div class="slide" id="slide3">
+            <div class="photo-frame">
+                <img src="ashu.jpg" alt="Ashu Bbu">
+            </div>
+            <h1 class="title-birthday">To My Sweet Heart Ash Bbu... 💖🧸</h1>
+            <button class="action-btn hidden-btn" id="btn-slide3" onclick="goToSlide4()">Keep Clicking ✨</button>
+            <p class="countdown-text" id="count-slide3">Just for you... reading time 🎀🌟</p>
+        </div>
+
+        <!-- SLIDE 4: EXPRESSION OF LOVE (GRAND FINALE) -->
+        <div class="slide" id="slide4">
+            <div class="message-grand">
+                Happy birthday to my sweet heart Ash bbu 💖 🐱
+            </div>
+            <div class="sub-message">
+                Happy birthday! May the God bless u, and for me, ur my blessing... ✨ 💝
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        let currentSlide = 1;
+        let flowInterval;
+
+        function startPresentation() {
+            const music = document.getElementById('bg-music');
+            
+            // Fast-forwards to exactly 23 seconds
+            music.currentTime = 23; 
+            music.play().catch(err => console.log("Audio presentation trigger deferred: ", err));
+            
+            changeSlide(2);
+            manageButtonTimeout('btn-slide2', 'count-slide2');
+        }
+
+        function goToSlide3() {
+            changeSlide(3);
+            manageButtonTimeout('btn-slide3', 'count-slide3');
+        }
+
+        function goToSlide4() {
+            changeSlide(4);
+        }
+
+        function changeSlide(slideNumber) {
+            document.getElementById(`slide${currentSlide}`).classList.remove('active');
+            document.getElementById(`slide${slideNumber}`).classList.add('active');
+            currentSlide = slideNumber;
+        }
+
+        function manageButtonTimeout(buttonId, textId) {
+            const btn = document.getElementById(buttonId);
+            const txt = document.getElementById(textId);
+            
+            btn.classList.add('hidden-btn');
+            txt.style.display = 'block';
+
+            setTimeout(() => {
+                btn.classList.remove('hidden-btn');
+                txt.style.display = 'none';
+            }, 5000); 
+        }
+
+        function initParticleRain() {
+            const flowerPool = ['🌸', '🌹', '💮', '🌷', '💐', '🌺'];
+            const starPool = ['✨', '⭐', '🌟', '✨'];
+            const cutePool = ['💖', '🧸', '🎀', '🐱', '💝', '💕', '💘'];
+            
+            flowInterval = setInterval(() => {
+                let selectedPool = [...flowerPool, ...starPool, ...cutePool];
+                spawnParticle(selectedPool);
+            }, 350); 
+        }
+
+        function spawnParticle(pool) {
+            const leaf = document.createElement('div');
+            leaf.classList.add('particle');
+            leaf.innerText = pool[Math.floor(Math.random() * pool.length)];
+            
+            leaf.style.left = Math.random() * 100 + 'vw';
+            
+            const size = Math.random() * (70 - 40) + 40;
+            leaf.style.fontSize = size + 'px';
+            
+            const speed = Math.random() * (18 - 12) + 12;
+            leaf.style.animationDuration = speed + 's';
+            
+            document.body.appendChild(leaf);
+            
+            setTimeout(() => {
+                leaf.remove();
+            }, speed * 1000);
+        }
+
+        initParticleRain();
+    </script>
+</body>
+</html>
